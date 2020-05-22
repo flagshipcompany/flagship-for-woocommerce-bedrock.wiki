@@ -20,3 +20,4 @@
 - (for without Composer only) Head to the the Plugins page, click "Add New", then in the page click "Upload Plugin". Upload the FlagShip plugin as a zip file. With it installed, click "Activate" below the FlagShip plugin in the Installed Plugins page.
 
 ### Configure plugin settings
+[[images/settings.png]]
